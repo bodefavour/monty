@@ -1,3 +1,5 @@
 # Emacs buffer files
 *#
 *~
+config.bat
+node_modules
